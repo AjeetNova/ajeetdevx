@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080a12" />
+    <meta
+      name="description"
+      content="AJEET NOVA — a project hub by Ajeet Vishwakarma. Explore experiments in web development, programming, and AI."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AJEET NOVA — Project Hub" />
+    <meta property="og:url" content="https://ajeetnova.github.io/ajeetdevx/" />
+    <meta
+      property="og:description"
+      content="A personal project hub for experiments in web development, programming, and AI."
+    />
+    <meta property="og:image" content="https://ajeetnova.github.io/ajeetdevx/assets/og-card.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://ajeetnova.github.io/ajeetdevx/" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>AJEET NOVA — Project Hub</title>
+    <script src="projects.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="./" aria-label="AJEET NOVA home">
+          <img src="assets/logo.svg" alt="" width="40" height="40" />
+          <span>AJEET <b>NOVA</b></span>
+        </a>
+        <div class="nav-links">
+          <a id="nav-about" href="#about">About</a>
+          <a id="nav-projects" href="#projects">Projects <span class="nav-count" id="nav-project-count">0</span></a>
+          <a class="nav-github" href="https://github.com/AjeetNova" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.09 3.83 1.42.1-.73.39-1.23.7-1.51-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.29-2.62 5.23-5.11 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main id="app" class="shell" tabindex="-1">
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> PERSONAL PROJECT HUB <span class="eyebrow-line"></span> INDIA</p>
+          <h1>Building the <span class="gradient-text">next idea.</span></h1>
+          <div class="type-line" aria-label="Hi, I'm Ajeet Vishwakarma">
+            <span class="type-prefix">›</span>
+            <span id="typing-text">Hi, I'm Ajeet Vishwakarma</span><span class="typing-caret" aria-hidden="true"></span>
+          </div>
+          <p class="hero-description">
+            A home for experiments, useful tools, and things I learn to build.
+            Follow along as I explore code, the web, and artificial intelligence.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="https://github.com/AjeetNova" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.64-1.24-1.64-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.09 3.83 1.42.1-.73.39-1.23.7-1.51-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.29-2.62 5.23-5.11 5.51.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg>
+              Visit GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-outer"></div>
+          <div class="orbit orbit-inner"></div>
+          <div class="hero-monogram">N<span>.</span></div>
+          <div class="float-chip chip-code"><span class="chip-symbol">&lt;/&gt;</span> curious by nature</div>
+          <div class="float-chip chip-ai"><span class="chip-symbol">✳</span> future AI developer</div>
+          <div class="art-grid"></div>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="Project hub summary">
+        <div class="stat-card"><span class="stat-label">PROJECTS</span><strong id="total-projects">0</strong><span class="stat-note">and counting</span></div>
+        <div class="stat-card"><span class="stat-label">CURRENTLY</span><strong class="stat-word">Learning</strong><span class="stat-note">one build at a time</span></div>
+        <div class="stat-card"><span class="stat-label">FOCUS</span><strong class="stat-word">Web <i>·</i> AI</strong><span class="stat-note">ideas into projects</span></div>
+        <a class="stat-card stat-link" href="https://github.com/AjeetNova" target="_blank" rel="noreferrer">
+          <span class="stat-label">OPEN SOURCE</span><strong class="stat-word">GitHub <span aria-hidden="true">↗</span></strong><span class="stat-note">see what I’m building</span>
+        </a>
+      </section>
+
+      <section class="about-section section-block" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2>Curiosity is my <span class="gradient-text">starting point.</span></h2>
+        </div>
+        <div class="about-content">
+          <p>
+            I’m <strong>Ajeet Vishwakarma</strong>, a Class 9 student from India. I enjoy mathematics,
+            programming, web development, and exploring how artificial intelligence works.
+            I’m learning step by step and building projects to put new ideas into practice.
+          </p>
+          <p class="about-goal"><span class="goal-mark">✳</span> My long-term goal is to become a <strong>software developer focused on AI.</strong></p>
+          <div class="interest-list" aria-label="Areas of interest">
+            <span>Mathematics</span><span>Web development</span><span>Programming</span><span>Artificial intelligence</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects-section section-block" id="projects">
+        <div class="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">THE WORKBENCH</p>
+            <h2>Projects <span class="project-heading-count" id="section-project-count">00</span></h2>
+            <p class="section-subtitle">Small steps, real builds. Pick something to explore.</p>
+          </div>
+          <span class="catalog-status"><span class="status-dot"></span> <span id="catalog-status">LIVE CATALOG</span></span>
+        </div>
+
+        <div class="project-toolbar">
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <span class="visually-hidden">Search projects</span>
+            <input id="project-search" type="search" placeholder="Search projects..." autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+          <div class="filter-list" id="category-filters" aria-label="Filter projects by category">
+            <button class="filter-chip is-active" type="button" data-category="All" aria-pressed="true">All <span id="filter-all-count">0</span></button>
+          </div>
+        </div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <p class="results-note" id="results-note"></p>
+      </section>
+
+      <section class="cta-panel">
+        <div>
+          <p class="eyebrow">FOLLOW THE JOURNEY</p>
+          <h2>More ideas are <span class="gradient-text">on the way.</span></h2>
+          <p>New projects will appear here as I learn, experiment, and build.</p>
+        </div>
+        <a class="button button-primary" href="https://github.com/AjeetNova" target="_blank" rel="noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
+        <div class="cta-glow" aria-hidden="true"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer shell">
+      <a class="brand footer-brand" href="./"><img src="assets/logo.svg" alt="" width="32" height="32" /><span>AJEET <b>NOVA</b></span></a>
+      <p>Built with curiosity by Ajeet Vishwakarma · <span id="copyright-year"></span></p>
+      <a href="https://github.com/AjeetNova" target="_blank" rel="noreferrer" aria-label="Ajeet on GitHub">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
