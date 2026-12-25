@@ -2,7 +2,7 @@
 
 A polished, responsive project hub for **Ajeet Vishwakarma**. Built with plain HTML, CSS, and JavaScript; project cards and their preview pages are generated from one data file.
 
-**Live site:** [ajeetnova.github.io/ajeetdevx](https://ajeetnova.github.io/ajeetdevx/)
+**GitHub Pages URL (after Pages is enabled):** [ajeetnova.github.io/ajeetdevx](https://ajeetnova.github.io/ajeetdevx/)
 
 **GitHub profile:** [github.com/AjeetNova](https://github.com/AjeetNova)
 
@@ -51,7 +51,7 @@ Then open <http://localhost:8000>.
 
 ## Deploy to GitHub Pages
 
-This repository includes a GitHub Actions Pages workflow. In the repository, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, then push to `main` (or run the workflow from the Actions tab). The workflow publishes the static site on each push to `main`.
+This repository includes a GitHub Actions Pages workflow. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. If a workflow run happened before Pages was enabled, open **Actions → Deploy to GitHub Pages → Run workflow** once to publish the current version. Future pushes to `main` deploy automatically.
 
 The site uses query-string project routes (for example `?project=my-project`) so project previews work on GitHub Pages without a server or custom rewrite rules. A custom `404.html` is included as a fallback for invalid paths.
 
